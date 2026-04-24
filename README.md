@@ -1,6 +1,6 @@
 #  Smart Promo Analytics
 
-This project analyzes how discount strategies impact customer behavior across segments (Loyal, New, High-Value, At-Risk) from 2022-2024.
+This project analyzes how discount strategies impact customer behavior across segments (Loyal, New, High-Value, At-Risk) from 2021-2023.
 
 ##  Features
 - Simulates customer data with segmentation
